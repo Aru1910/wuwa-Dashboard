@@ -89,7 +89,7 @@ content:
             type: image
           - name: color
             label: Primary Accent Color
-            type: color
+            type: string
           - name: glow
             label: Radial Backlight Glow (rgba)
             type: string
