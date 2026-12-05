@@ -1,36 +1,60 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-  <title>MY Wuwa WEB</title> <!--    title     -->
-  <link rel="stylesheet" href="css/style1.css" </head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MY Wuwa WEB</title>
+  <link rel="stylesheet" href="css/style1.css">
+</head>
 
 <body>
-  <img class="main-image" src="images/main-image.png" alt="main-img">
-<nav class="navbar" aria-label="Main Navigation">
-  <div class="top-bar">
-    <div class="nav-section">
-      <div class="avatar-ring">
-        <img src="https://cdn.prydwen.gg/images/ww/characters/phr_icon.webp" alt="profile-img" class="profile-image">
+
+  <!-- ================= HEADER LOGO ================= -->
+  <img class="main-image" src="images/main-image.png" alt="Wuthering Waves Logo">
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar" aria-label="Main Navigation">
+    <div class="top-bar">
+      <div class="nav-section">
+        <div class="avatar-ring">
+          <img src="https://cdn.prydwen.gg/images/ww/characters/phr_icon.webp" alt="Phrolova Avatar"
+            class="profile-image">
+        </div>
+        <span class="profile-name"><b>Fallacy</b></span>
+        <span class="active-status">ON</span>
       </div>
-      <span class="profile-name"><b>Fallacy</b></span>
-      <span class="active-status">ON</span>
+
+      <div class="nav-section">
+        <ul class="nav-links">
+          <li class="home"><a href="#">Home</a></li>
+          <li class="about"><a href="#">About</a></li>
+          <li class="characters"><a href="#">Characters</a></li>
+          <li class="connect"><a href="#">Connect</a></li>
+        </ul>
+      </div>
     </div>
-    <div class="nav-section">
-      <ul class="nav-links">
-        <li class="home"><a href="#">Home</a></li>
-        <li class="about"><a href="#">About</a></li>
-        <li class="characters"><a href="#">Characters</a></li>
-        <li class="connect"><a href="#">Connect</a></li>
-      </ul>
-    </div>
+  </nav>
+
+  <!-- ================= LIVE SPOTIFY PILL (LANYARD) ================= -->
+  <div class="hero-spotify-slot">
+    <a id="spotify-link" class="spotify-card offline" href="https://open.spotify.com" target="_blank">
+      <img id="spotify-art" class="spotify-art" src="https://cdn.prydwen.gg/images/ww/characters/phr_icon.webp"
+        alt="Album Art">
+      <div class="eq-bars">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="spotify-meta">
+        <span id="spotify-status" class="spotify-status">SPOTIFY // IDLE</span>
+        <span id="spotify-track" class="spotify-track">Not playing anything right now</span>
+      </div>
+    </a>
   </div>
-</nav>
 
+  <!-- ================= MAIN RESONATOR PREVIEW ================= -->
   <section class="main-resonator-preview">
-
     <div class="resonator-art">
-      <img src="images/phro-resonator.jpg" alt="phro-art" class="resonator-art-image">
+      <img src="images/phro-resonator.jpg" alt="Phrolova Resonator Art" class="resonator-art-image">
     </div>
 
     <div class="resonator-info">
@@ -51,13 +75,17 @@
             <li>CR: 98.2%</li>
             <li>CD: 329%</li>
           </ul>
-          <p class="blurb">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ad reprehenderit, sint minima quae
+          <p class="blurb">
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ad reprehenderit, sint minima quae
             et, earum reiciendis qui sit aliquid sequi rem asperiores exercitationem id! Quod rerum voluptas commodi
-            animi esse.</p>
+            animi esse.
+          </p>
         </div>
       </div>
     </div>
   </section>
+
+  <!-- ================= ROVER STATS STRIP ================= -->
   <ul class="rover-stats">
     <li class="rover-stats-flex">
       <span class="stat-label">ROVER UID</span>
@@ -71,7 +99,8 @@
       <span class="stat-label">UNION LEVEL</span>
       <span class="stat-value">80</span>
     </li>
-    <li class="rover-stats-flex"><span class="stat-label">DB LEVEL</span>
+    <li class="rover-stats-flex">
+      <span class="stat-label">DB LEVEL</span>
       <span class="stat-value">30</span>
     </li>
     <li class="rover-stats-flex">
@@ -79,27 +108,32 @@
       <span class="stat-value">SEA</span>
     </li>
   </ul>
+
+  <!-- ================= DASHBOARD SPLIT (SQUAD & FOCUS) ================= -->
   <section class="dashboard-split">
+    <!-- Left Column: Active Squad -->
     <div class="active-squad">
       <h3>ACTIVE SQUAD</h3>
       <ul class="team-list">
         <li>
           <span class="role">DMG-DEALER</span>
-          <span class="image-name"><img src="images/sigrika-icon.webp" class="image-name-style"></span>
+          <span class="image-name"><img src="images/sigrika-icon.webp" alt="Sigrika" class="image-name-style"></span>
           <span class="name-role">SIGRIKA</span>
         </li>
         <li>
           <span class="role">SUB-DPS</span>
-          <span class="image-name"><img src="images/qiuyan_icon.webp" class="image-name-style"></span>
+          <span class="image-name"><img src="images/qiuyan_icon.webp" alt="Qiuyan" class="image-name-style"></span>
           <span class="name-role">QUIYAN</span>
         </li>
         <li>
           <span class="role">SUPPORT</span>
-          <span class="image-name"><img src="images/sk-icon.webp" class="image-name-style"></span>
+          <span class="image-name"><img src="images/sk-icon.webp" alt="Shorekeeper" class="image-name-style"></span>
           <span class="name-role">SHOREKEEPER</span>
         </li>
       </ul>
     </div>
+
+    <!-- Right Column: Current Focus -->
     <div class="current-focus">
       <h3>CURRENT FOCUS</h3>
       <div class="farming">
@@ -110,30 +144,57 @@
       </div>
     </div>
   </section>
-  <div class="explore-bar">
-    <H4 class="explore">EXPLORE BY ATTRIBUTE : </H4>
-    <ul class="explore-list">
 
-      <li class="element"><span><img src="images/element_spectro.webp"></span>
+  <!-- ================= ATTRIBUTE QUICK-JUMP BAR ================= -->
+  <div class="explore-bar">
+    <h4 class="explore">EXPLORE BY ATTRIBUTE :</h4>
+    <ul class="explore-list">
+      <li class="element">
+        <span><img src="images/element_spectro.webp" alt="Spectro"></span>
         <span>SPECTRO</span>
       </li>
-      <li class="element"><span><img src="images/element_havoc.webp"></span>
+      <li class="element">
+        <span><img src="images/element_havoc.webp" alt="Havoc"></span>
         <span>HAVOC</span>
       </li>
-      <li class="element"><span><img src="images/element_aero.webp"></span>
+      <li class="element">
+        <span><img src="images/element_aero.webp" alt="Aero"></span>
         <span>AERO</span>
       </li>
-      <li class="element"><span><img src="images/element_fusion.webp"></span>
+      <li class="element">
+        <span><img src="images/element_fusion.webp" alt="Fusion"></span>
         <span>FUSION</span>
       </li>
-      <li class="element"><span><img src="images/element_glacio.webp"></span>
+      <li class="element">
+        <span><img src="images/element_glacio.webp" alt="Glacio"></span>
         <span>GLACIO</span>
       </li>
-      <li class="element"><span><img src="images/element_electro.webp"></span>
+      <li class="element">
+        <span><img src="images/element_electro.webp" alt="Electro"></span>
         <span>ELECTRO</span>
       </li>
     </ul>
   </div>
+
+  <!-- ================= SITE FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-info">
+        <span class="footer-brand">FALLACY // ROVER TERMINAL</span>
+        <span class="footer-uid">UID: 905644642 • SEA SERVER</span>
+      </div>
+
+      <ul class="footer-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Characters</a></li>
+        <li><a href="#">Connect</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- ================= SCRIPTS ================= -->
+  <script src="script.js"></script>
 </body>
 
 </html>
