@@ -1,0 +1,107 @@
+media:
+  input: images
+  output: images
+
+content:
+  - name: roster
+    label: Resonator Roster
+    type: file
+    path: data/roster.json
+    fields:
+      - name: resonators
+        label: Resonators
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Unique ID (lowercase, no spaces)
+            type: string
+            required: true
+          - name: name
+            label: Character Name (ALL CAPS)
+            type: string
+            required: true
+          - name: element
+            label: Element
+            type: select
+            options:
+              values: [HAVOC, SPECTRO, AERO, FUSION, GLACIO, ELECTRO]
+          - name: elementIcon
+            label: Element Icon
+            type: image
+          - name: weaponType
+            label: Weapon Type
+            type: select
+            options:
+              values: [SWORD, BROADBLADE, PISTOLS, GAUNTLETS, RECTIFIER]
+          - name: level
+            label: Level Display
+            type: string
+            default: "LV. 90 / 90"
+          - name: stars
+            label: Rarity Stars
+            type: select
+            options:
+              values: ["★★★★★", "★★★★"]
+          - name: sequence
+            label: Resonance Chain
+            type: string
+            default: "RESONANCE CHAIN: S0"
+          - name: weaponName
+            label: Equipped Weapon Name
+            type: string
+          - name: weaponLvl
+            label: Weapon Level
+            type: string
+            default: "(Lv. 90)"
+          - name: weaponIcon
+            label: Weapon Icon
+            type: image
+          - name: critRate
+            label: Crit Rate (%) - Number Only
+            type: number
+          - name: critDmg
+            label: Crit DMG (with %)
+            type: string
+          - name: atk
+            label: ATK Display (with comma)
+            type: string
+          - name: atkPercent
+            label: ATK Bar Fill (0 to 100)
+            type: number
+          - name: er
+            label: Energy Regen (with %)
+            type: string
+          - name: echoSet
+            label: Echo Set Name
+            type: string
+          - name: echoBanner
+            label: Echo Banner Title
+            type: string
+          - name: dmgBonus
+            label: Element DMG Bonus Pill
+            type: string
+          - name: icon
+            label: Arc Portrait Icon (Square)
+            type: image
+          - name: art
+            label: Dossier Splash Art (Tall Render)
+            type: image
+          - name: color
+            label: Primary Accent Color
+            type: color
+          - name: glow
+            label: Radial Backlight Glow (rgba)
+            type: string
+            default: "rgba(158, 27, 50, 0.36)"
+          - name: echoes
+            label: Equipped Echoes (5 Slots)
+            type: object
+            list: true
+            fields:
+              - name: icon
+                label: Echo Icon
+                type: image
+              - name: cost
+                label: Echo Cost (4, 3, or 1)
+                type: number

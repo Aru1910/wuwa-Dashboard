@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHARACTER PAGE</title>
+    <link rel="stylesheet" href="css/stylecharacters.css">
+</head>
+
+<body>
+    <!-- ================= HEADER LOGO ================= -->
+    <img class="main-image" src="images/main-image.png" alt="Wuthering Waves Logo">
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar" aria-label="Main Navigation">
+        <div class="top-bar">
+            <!-- Left: Profile Avatar & Status -->
+            <div class="nav-section">
+                <div class="avatar-ring">
+                    <img src="https://cdn.prydwen.gg/images/ww/characters/phr_icon.webp" alt="Phrolova Avatar"
+                        class="profile-image">
+                </div>
+                <span class="profile-name"><b>Fallacy</b></span>
+                <span class="active-status">ON</span>
+            </div>
+
+            <!-- Right: Page Navigation Links -->
+            <div class="nav-section">
+                <ul class="nav-links">
+                    <li class="home"><a href="index.html">Home</a></li>
+                    <li class="about"><a href="#">About</a></li>
+                    <li class="characters"><a href="characters.html">Characters</a></li>
+                    <li class="connect"><a href="connect.html">Connect</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================= MAIN ROSTER CONTAINER ================= -->
+    <main class="roster-wrapper">
+
+        <!-- ================= ROSTER HEADER & ELEMENT FILTERS ================= -->
+        <section class="roster-header">
+            <div class="roster-title">
+                <h2>RESONATORS</h2>
+                <p>TERMINAL ARCHIVE // ROSTER DIRECTORY</p>
+            </div>
+
+            <div class="element-filters">
+                <ul class="explore-list">
+                    <li class="element-roster active" data-element="ALL">
+                        <span>
+                            <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" style="display: block;">
+                                <rect x="1" y="1" width="6" height="6" rx="1" />
+                                <rect x="9" y="1" width="6" height="6" rx="1" />
+                                <rect x="1" y="9" width="6" height="6" rx="1" />
+                                <rect x="9" y="9" width="6" height="6" rx="1" />
+                            </svg>
+                        </span>
+                        <span>ALL</span>
+                    </li>
+                    <li class="element-roster" data-element="SPECTRO">
+                        <span><img src="images/element_spectro.webp" alt="Spectro"></span>
+                        <span>SPECTRO</span>
+                    </li>
+                    <li class="element-roster" data-element="HAVOC">
+                        <span><img src="images/element_havoc.webp" alt="Havoc"></span>
+                        <span>HAVOC</span>
+                    </li>
+                    <li class="element-roster" data-element="AERO">
+                        <span><img src="images/element_aero.webp" alt="Aero"></span>
+                        <span>AERO</span>
+                    </li>
+                    <li class="element-roster" data-element="FUSION">
+                        <span><img src="images/element_fusion.webp" alt="Fusion"></span>
+                        <span>FUSION</span>
+                    </li>
+                    <li class="element-roster" data-element="GLACIO">
+                        <span><img src="images/element_glacio.webp" alt="Glacio"></span>
+                        <span>GLACIO</span>
+                    </li>
+                    <li class="element-roster" data-element="ELECTRO">
+                        <span><img src="images/element_electro.webp" alt="Electro"></span>
+                        <span>ELECTRO</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ================= 2-COLUMN ARC PICKER & DOSSIER STAGE ================= -->
+        <section class="roster-stage">
+
+            <!-- Left: Scrollable Orbital Character Arc (Populated by JS) -->
+            <aside class="arc-rail" id="arc-rail">
+                <!-- Radial Scale Ticks & Chevron -->
+       <svg class="arc-scale-svg" viewBox="0 0 330 560" fill="none">
+    <g id="arc-ticks" class="arc-ticks">
+        <circle cx="-120" cy="280" r="272" stroke="rgba(255,255,255,0.22)" stroke-width="8" stroke-dasharray="1.5 7.5" />
+        <circle cx="-120" cy="280" r="214" stroke="rgba(255,255,255,0.14)" stroke-width="5" stroke-dasharray="1 10" />
+    </g>
+    <circle cx="-120" cy="280" r="245" stroke="var(--theme-color)" stroke-width="1.5" stroke-opacity="0.55" />
+    <text x="68" y="285" fill="var(--theme-color)" font-size="16" font-family="monospace" font-weight="bold">»</text>
+</svg>
+
+                <!-- Up Scroll Control -->
+                <button class="arc-nav-btn arc-nav-up" id="arc-prev" type="button" aria-label="Previous Resonator">▲</button>
+
+                <!-- Dynamic Character Portraits Injected Here -->
+                <ul class="arc-list" id="arc-list"></ul>
+
+                <!-- Bottom Counter + Down Scroll Control -->
+                <div class="arc-bottom-bar">
+                    <span class="arc-counter" id="arc-counter">00 / 00</span>
+                    <button class="arc-nav-btn arc-nav-down" id="arc-next" type="button" aria-label="Next Resonator">▼</button>
+                </div>
+            </aside>
+
+            <!-- Right: Glassmorphic Character Dossier (Populated by JS) -->
+            <div class="dossier-card">
+                <!-- Left: Tall Character Splash Art -->
+                <div class="dossier-art">
+                    <img id="dossier-img" src="" alt="Resonator Splash Art">
+                </div>
+
+                <!-- Right: Stats & Echoes Stack -->
+                <div class="dossier-info">
+
+                    <!-- Tier 1: Name, Element, Weapon Type & Level -->
+                    <div class="dossier-top">
+                        <div class="dossier-top-left">
+                            <h1 id="dossier-name">LOADING...</h1>
+                            <div class="dossier-tags">
+                                <span class="dossier-attribute">
+                                    <img id="dossier-element-icon" src="" alt="Element">
+                                    <span id="dossier-element-text">--</span>
+                                </span>
+                                <span id="dossier-weapon-type" class="dossier-weapon-type">--</span>
+                            </div>
+                        </div>
+
+                        <div class="dossier-top-right">
+                            <span id="dossier-level" class="dossier-level">LV. -- / --</span>
+                            <span id="dossier-stars" class="dossier-stars">★★★★★</span>
+                            <span id="dossier-sequence" class="dossier-sequence">RESONANCE CHAIN: --</span>
+                        </div>
+                    </div>
+
+                    <!-- Tier 2: 3x2 Stat Grid -->
+                    <div class="stats-grid">
+                        <!-- 1. Weapon -->
+                        <div class="stat-box">
+                            <span class="stat-label">⚔ WEAPON</span>
+                            <div class="stat-weapon-row">
+                                <img id="dossier-weapon-icon" src="" alt="Weapon">
+                                <span class="stat-value-sm">
+                                    <span id="dossier-weapon-name">--</span><br>
+                                    <small id="dossier-weapon-lvl"></small>
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- 2. Crit Rate + Semi-Circle Gauge -->
+                        <div class="stat-box">
+                            <span class="stat-label">✦ CRIT RATE</span>
+                            <div class="stat-crit-row">
+                                <span id="dossier-cr" class="stat-value">0%</span>
+                                <svg class="crit-gauge" width="64" height="36" viewBox="0 0 80 44">
+                                    <path d="M 8 40 A 32 32 0 0 1 72 40" fill="none" stroke="rgba(255,255,255,0.12)"
+                                        stroke-width="7" stroke-linecap="round" />
+                                    <path id="dossier-cr-arc" d="M 8 40 A 32 32 0 0 1 72 40" fill="none"
+                                        stroke="#ff4d6d" stroke-width="7" stroke-linecap="round"
+                                        stroke-dasharray="0 100" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- 3. Crit DMG -->
+                        <div class="stat-box">
+                            <span class="stat-label">❖ CRIT DMG</span>
+                            <span id="dossier-cd" class="stat-value">0%</span>
+                        </div>
+
+                        <!-- 4. Attack + Progress Bar -->
+                        <div class="stat-box">
+                            <span class="stat-label">⚔ ATK</span>
+                            <span id="dossier-atk" class="stat-value">0</span>
+                            <div class="atk-track">
+                                <div id="dossier-atk-bar" class="atk-fill" style="width: 0%;"></div>
+                            </div>
+                        </div>
+
+                        <!-- 5. Energy Regen -->
+                        <div class="stat-box">
+                            <span class="stat-label">◎ ENERGY REGEN</span>
+                            <span id="dossier-er" class="stat-value">0%</span>
+                        </div>
+
+                        <!-- 6. Echo Synergy -->
+                        <div class="stat-box">
+                            <span class="stat-label">◈ ECHO SYNERGY</span>
+                            <div class="stat-weapon-row">
+                                <img id="dossier-echo-icon" src="" alt="Echo Set">
+                                <span class="stat-value-sm">
+                                    <span id="dossier-echo-set">--</span><br>
+                                    <small>(5-PC)</small>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tier 3: Equipped Echoes (Populated Dynamically by JS) -->
+                    <div class="echo-section">
+                        <div class="echo-section-top">
+                            <span class="dossier-echo-section-top-name">
+                                <img id="dossier-echo-banner-icon" src="" alt="Element">
+                                <span id="dossier-echo-banner-title">EQUIPPED ECHOES</span>
+                            </span>
+                            <span id="dossier-dmg-bonus" class="dossier-total-dmg-bonus-number">--</span>
+                        </div>
+
+                        <div class="echo-section-bottom" id="dossier-echo-slots"></div>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="characters.js"></script>
+</body>
+
+</html>
